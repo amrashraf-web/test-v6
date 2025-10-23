@@ -1,0 +1,42 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: test-v6
+  description: A new Node.js microservice
+  annotations:
+    github.com/project-slug: amrashraf-web/test-v6
+    jenkins.io/job-full-name: test-v6
+    backstage.io/kubernetes-label-selector: "app.kubernetes.io/name=test-v6"
+    backstage.io/kubernetes-namespace: backstage-services
+    sonarqube.org/instance-name: default
+    sonarqube.org/project-key: test-v6
+    backstage.io/techdocs-ref: dir:.
+    prometheus.io/scrape: 'true'
+    prometheus.io/port: '3000'
+    prometheus.io/path: '/metrics'
+  tags:
+    - nodejs
+    - express
+    - microservice
+    - node-20
+    - npm
+  links:
+    - url: https://github.com/amrashraf-web/test-v6
+      title: GitHub Repository
+      icon: github
+    - url: http://localhost:8080/job/test-v6
+      title: Jenkins CI
+      icon: dashboard
+    - url: http://localhost:9000/dashboard?id=test-v6
+      title: SonarQube
+      icon: dashboard
+    - url: http://test-v6.backstage-services.svc.cluster.local:3000/health
+      title: Health Check
+      icon: health
+spec:
+  type: service
+  lifecycle: experimental
+  owner: user:default/amrashraf-web
+  providesApis: []
+  consumesApis: []
+  dependsOn: []

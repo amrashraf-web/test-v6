@@ -1,0 +1,8 @@
+site_name: 'test-v6'
+site_description: A new Node.js microservice
+
+nav:
+  - Home: index.md
+
+plugins:
+  - techdocs-core
